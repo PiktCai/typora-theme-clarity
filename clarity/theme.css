@@ -167,3 +167,35 @@
 .typora-export-content .md-image img {
   border-radius: 8px;
 }
+
+/* Footnotes & hover popover (fixes Typora V2 beta's oversized 1.38889rem tooltip) */
+.ty-document sup.md-footnote,
+.typora-export-content sup.md-footnote {
+  color: var(--theme-accent);
+  font-weight: 500;
+  border-radius: 4px;
+}
+
+.ty-document .md-f-tooltip {
+  font-size: 13px;
+  line-height: 1.5;
+  max-width: min(24rem, 78vw);
+  padding: 9px 12px;
+  border-radius: 8px;
+  background-color: var(--theme-tooltip-bg);
+  color: var(--theme-text);
+  border: 1px solid var(--theme-border);
+  box-shadow: 0 4px 16px rgb(0 0 0 / 0.1), 0 1px 4px rgb(0 0 0 / 0.05);
+  --color-inline-code-bg: var(--theme-inline-code-bg);
+  --color-link: var(--theme-accent);
+}
+
+:root[data-appearance="dark"] .ty-document .md-f-tooltip {
+  box-shadow: 0 6px 20px rgb(0 0 0 / 0.45), 0 1px 4px rgb(0 0 0 / 0.25);
+}
+
+.ty-document .md-def-footnote,
+.typora-export-content .md-def-footnote {
+  font-size: 0.9em;
+  color: var(--theme-muted);
+}
