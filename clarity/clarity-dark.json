@@ -1,0 +1,108 @@
+{
+  "name": "clarity-dark",
+  "type": "dark",
+  "colors": {
+    "editor.background": "#222220",
+    "editor.foreground": "#f0efed"
+  },
+  "tokenColors": [
+    {
+      "scope": [
+        "comment",
+        "punctuation.definition.comment"
+      ],
+      "settings": {
+        "foreground": "#9e9a94"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "storage.type",
+        "storage.modifier",
+        "keyword.control",
+        "keyword.operator.new",
+        "keyword.operator.expression"
+      ],
+      "settings": {
+        "foreground": "#f8a6c8"
+      }
+    },
+    {
+      "scope": [
+        "string",
+        "string.quoted",
+        "string.template",
+        "punctuation.definition.string"
+      ],
+      "settings": {
+        "foreground": "#83d197"
+      }
+    },
+    {
+      "scope": [
+        "constant.numeric",
+        "constant.language",
+        "constant.character",
+        "constant.other"
+      ],
+      "settings": {
+        "foreground": "#f1a275"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function",
+        "support.function",
+        "meta.function-call",
+        "variable.other.property",
+        "variable.parameter"
+      ],
+      "settings": {
+        "foreground": "#b897f4"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "entity.name.namespace",
+        "entity.name.tag",
+        "support.type",
+        "support.class"
+      ],
+      "settings": {
+        "foreground": "#63a8f8"
+      }
+    },
+    {
+      "scope": [
+        "entity.other.attribute-name",
+        "meta.object-literal.key",
+        "support.type.property-name"
+      ],
+      "settings": {
+        "foreground": "#f9dc78"
+      }
+    },
+    {
+      "scope": [
+        "variable",
+        "punctuation",
+        "keyword.operator"
+      ],
+      "settings": {
+        "foreground": "#f0efed"
+      }
+    },
+    {
+      "scope": [
+        "invalid",
+        "invalid.illegal"
+      ],
+      "settings": {
+        "foreground": "#ff8583"
+      }
+    }
+  ]
+}
