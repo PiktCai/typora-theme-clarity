@@ -1,15 +1,15 @@
 #:schema https://docs.typora.io/schema/theme-1.json
 # Clarity — Notion × ChatGPT Fusion Theme for Typora V2
 # Combines Notion's warm human-crafted neutral surfaces, coral-red inline code,
-# pastel Callout cards, editorial blockquotes, and "tight inside, airy between" rhythm
-# with ChatGPT's CJK-friendly font stack, minimal line tables, rounded code cards,
+# pastel Callout cards, full-grid tables, and "tight inside, airy between" rhythm
+# with ChatGPT's CJK-friendly font stack, muted editorial blockquotes,
 # and modern Codex syntax palette.
 
 name = "Clarity"
 color-scheme = "auto"
 author = "PiktCai"
-version = "1.1.0"
-description = "Notion × ChatGPT fusion: warm neutral surfaces, crisp CJK-English rhythm, Notion Callouts, coral inline code, minimal tables, and modern syntax highlighting."
+version = "1.2.0"
+description = "Notion × ChatGPT fusion: warm neutral surfaces, crisp CJK-English rhythm, Notion Callouts & grid tables, coral inline code, and modern syntax highlighting."
 css = "theme.css"
 
 [vars]
@@ -41,7 +41,7 @@ inline-code-bg = "#211b170d"
 inline-code-text = "#cf5148"
 border = "#e6e5e3"
 hr-color = "#1c13011c"
-table-border = "#1c130114"
+table-border = "#e6e5e3"
 table-row-hover = "#37352f06"
 quote-bar = "#2c2c2b29"
 checkbox-border = "#383836"
@@ -81,7 +81,7 @@ inline-code-bg = "#ffffff10"
 inline-code-text = "#eb6f67"
 border = "#383836"
 hr-color = "#ffffeb1a"
-table-border = "#ffffff14"
+table-border = "#383836"
 table-row-hover = "#ffffff0d"
 quote-bar = "#ffffff29"
 checkbox-border = "#d4d3cf"
@@ -213,9 +213,9 @@ border = "transparent"
 radius = "4px"
 
 [elements.table]
-style = "lines"
+style = "grid"
 border = "$table-border"
-header-bg = "transparent"
+header-bg = "$surface"
 header-transform = "none"
 
 [elements.link]

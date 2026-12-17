@@ -118,7 +118,7 @@
   text-decoration-color: var(--theme-link-underline);
 }
 
-/* ChatGPT table font-size step-down, clean last row & Notion warm row hover */
+/* Notion-style full-grid tables: compact cell scale, calm header weight & warm row hover */
 .ty-document .md-table th,
 .ty-document .md-table td,
 .typora-export-content .md-table th,
@@ -128,7 +128,7 @@
 
 .ty-document .md-table th,
 .typora-export-content .md-table th {
-  font-weight: 600;
+  font-weight: 500;
   color: var(--theme-heading);
 }
 
@@ -145,13 +145,6 @@
 .ty-document .md-table tbody tr:hover,
 .typora-export-content .md-table tbody tr:hover {
   background-color: var(--theme-table-row-hover);
-}
-
-.ty-document .md-table tbody tr:last-child,
-.ty-document .md-table tbody tr:last-child td,
-.typora-export-content .md-table tbody tr:last-child,
-.typora-export-content .md-table tbody tr:last-child td {
-  border-bottom: 0;
 }
 
 /* Notion Properties-style YAML frontmatter block */
